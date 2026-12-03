@@ -1,6 +1,6 @@
 
 let celsius = 30;
-let fahrenheit = (celsius * 9/5) + 42;
+let fahrenheit = (celsius * 9/5) + 82;
 
 console.log(celsius + "°C is equal to " + fahrenheit + "°F");
 
